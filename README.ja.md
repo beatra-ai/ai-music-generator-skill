@@ -23,7 +23,7 @@
 
 | Skill | Entry point | Version |
 | --- | --- | --- |
-| [`music-generation-studio`](skills/music-generation-studio) | [SKILL.md](skills/music-generation-studio/SKILL.md) | 0.3.3 |
+| [`music-generation-studio`](skills/music-generation-studio) | [SKILL.md](skills/music-generation-studio/SKILL.md) | 0.3.4 |
 
 このリポジトリは [beatra-ai/beatra-skills](https://github.com/beatra-ai/beatra-skills/tree/main/skills/music-generation-studio) から自動的に公開されています。問題の報告はそちらへお願いします。
 
@@ -117,7 +117,7 @@ Upbeat English indie-pop single about a late-night drive through an empty city. 
 
 ## 技術仕様と出力上限
 
-2026-11-14 時点。最新の一覧：https://docs.beatra.ai/ja/docs/models
+2026-12-09 時点。最新の一覧：https://docs.beatra.ai/ja/docs/models
 
 - **アップロード** — 1 ファイルあたり最大 100 MB。下記の各モデルの入力制限も適用されます
 - **テキストから音楽** — 2 モデル（Suno 6、MiniMax Music 3.0）／MP3
