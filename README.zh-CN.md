@@ -14,7 +14,7 @@
 | **能做什么** | 从主题、歌词、画面或参考音频开始，明确曲风、结构与人声方向，制作可试听的歌曲、纯音乐、BGM 和视频配乐，再集中调整最关键的问题。 |
 | **底层模型** | Suno 6、MiniMax Music 3.0 |
 | **运行要求** | Python 3.10+，以及能加载 `SKILL.md` 的 Agent |
-| **费用** | 安装免费。每次生成消耗 Beatra 账号积分，只有你明确要求这次生成或批准确认卡后才会付费。 |
+| **费用** | 安装免费。Beatra 新账号赠送 600 初始积分（不过期）。支持单次购买、不自动续费（国际站 Starter $9.90 含 17,000 积分/30 天，加量包 $5 起永不过期；中国站 ¥29 起）。仅在你明确要求该次生成或批准确认卡后才扣费。 |
 | **支持的 Agent** | Claude Code、Cursor、Codex、Windsurf、Cline、OpenClaw |
 
 <p align="center"><img src="assets/cover.webp" width="800" alt="歌曲《Green Lights All the Way》的封面，画面是深夜空无一人的城市街道。由 Beatra AI 生成。"></p>
@@ -30,6 +30,12 @@
 该 Skill 也常被称为 `ai-music-generator`（安装名为 `music-generation-studio`）。
 
 ## 安装
+
+直接连接 Beatra 远程 MCP 服务（支持标准 MCP OAuth 浏览器登录授权，SSH/容器环境可用[设备码连接](https://docs.beatra.cn/zh/docs/agent-connect?utm_source=github&utm_medium=flagship&utm_campaign=ai-music-generator-skill)）：
+
+```bash
+claude mcp add --transport http beatra https://mcp.beatra.ai/mcp
+```
 
 使用 [`skills`](https://skills.sh) CLI：
 
